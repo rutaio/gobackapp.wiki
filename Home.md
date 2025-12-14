@@ -1,1 +1,49 @@
-Welcome to the gobackapp wiki!
+# Go Back App — Wiki
+
+Welcome to the Go Back App documentation.
+
+Go Back App is an early-stage SaaS MVP built to explore how people who work alone can maintain **continuity** across long-term work threads.
+
+This Wiki documents:
+- the problem the app explores
+- the core concepts behind it
+- the intentionally small scope of Phase 1
+- the reasoning behind product and engineering decisions
+
+The project is learning-driven and evolving in public.
+
+---
+
+## What Go Back App is about
+
+Go Back App is a calm continuity tool for people who work alone and juggle many threads.
+
+Instead of focusing on productivity or task management, it supports:
+- returning to work after breaks
+- reconnecting with context
+- deciding one small next action
+- continuing without pressure
+
+---
+
+## Current status
+
+The project is currently in **Phase 1 (MVP)**.
+
+Phase 1 focuses on validating the core continuity loop:
+select a thread → review past context → write a short check-in → leave with clarity and a good feeling that "I'm moving forward with my threads". Typically, based on their checkin, a user would go and do the actual focused work they said they will do in the checkin.
+
+---
+
+## How to navigate this Wiki
+
+- **Problem & Idea**  
+  Why this project exists and what problem it explores
+
+- **Phase 1 Scope (MVP)**  
+  What Phase 1 includes, what is intentionally out of scope and when Phase 1 is considered done
+
+- **Core Concepts**  
+  Explanation of key ideas such as Threads and Check-ins
+
+This documentation is written primarily for reflection.
