@@ -37,13 +37,10 @@ select a thread → review past context → write a short check-in → leave wit
 
 ## How to navigate this Wiki
 
-- **Problem & Idea**  
-  Why this project exists and what problem it explores
+- [**Problem & Idea**](https://github.com/rutaio/gobackapp/wiki/Problem-&-Idea): Why this project exists and what problem it explores
 
-- **Phase 1 Scope (MVP)**  
-  What Phase 1 includes, what is intentionally out of scope and when Phase 1 is considered done
+- [**Phase 1 Scope (MVP)**](https://github.com/rutaio/gobackapp/wiki/Phase-1): What Phase 1 includes, what is intentionally out of scope and when Phase 1 is considered done
 
-- **Core Concepts**  
-  Explanation of key ideas such as Threads and Check-ins
+- [**Core Concepts**](https://github.com/rutaio/gobackapp/wiki/Core-Concepts): Explanation of key ideas such as Threads and Check-ins
 
 This documentation is written primarily for reflection.
