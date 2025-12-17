@@ -43,4 +43,6 @@ select a thread → review past context → write a short check-in → leave wit
 
 - [**Core Concepts**](https://github.com/rutaio/gobackapp/wiki/Core-Concepts): Explanation of key ideas such as Threads and Check-ins
 
+- [**Phase 2 - Exploration Stage**](https://github.com/rutaio/gobackapp/wiki/Phase-2): possible directions of the app
+
 This documentation is written primarily for reflection.
