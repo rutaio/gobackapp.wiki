@@ -37,7 +37,7 @@ select a thread → review past context → write a short check-in → leave wit
 
 ## How to navigate this Wiki
 
-- [**Problem & Idea**](https://github.com/rutaio/gobackapp/wiki/Problem-&-Idea): Why this project exists and what problem it explores
+- [**Problem & Idea**](https://github.com/rutaio/gobackapp/wiki/Idea-&-Problem): Why this project exists and what problem it explores
 
 - [**Phase 1 Scope (MVP)**](https://github.com/rutaio/gobackapp/wiki/Phase-1): What Phase 1 includes, what is intentionally out of scope and when Phase 1 is considered done
 
