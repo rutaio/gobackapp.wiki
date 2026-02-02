@@ -1,55 +1,59 @@
-# Future Directions (Not Implemented)
+# Phase 2 — From Continuity to Solo Strategy
+This page describes the next evolution of Go Back after Phase 1.
 
-This page captures **validated ideas and future directions** for Go Back App.
+* Phase 1 validated a simple but powerful loop: return → remember → take one small step.
+* Phase 2 explores how that loop can grow into a personal strategy practice for solo creators (without becoming a productivity system, or goal manager).
 
-These ideas come from early user interviews and prototype testing.  
-They are **not a roadmap** and **not commitments**.  
-They will only be revisited after Phase 1 is built and used in real life.
+These directions are informed by:
+* early user feedback,
+* long-term personal use,
+* and observing how solo creators reflect, decide and act in conditions of **uncertainty**.
 
----
+## Continuity as Strategic Memory
+Goal: “When I return, I remember not just what I did, but where my work is heading.”
 
-## Continuity & Ownership
+Phase 2 deepens continuity from simple recall --> strategic memory:
+1. Threads become long-lived containers for evolving ideas via activity logs.
+2. Past actions provide context for present decisions.
+3. Return feels natural even after long gaps.
 
-**Goal:**  
-> “My work survives, feels personal and belongs to me.”
+## Reflection as a Solo Strategy Practice
+Goal: “I can step back, reflect across threads and decide what deserves my energy next.”
 
-Possible directions:
-- Supabase for authentication and data persistence
-- Naming flexibility (e.g. Threads vs Branches)
-- Thread icons or images
-- Rename, archive, or restore threads
-- Light thread history (last 1–3 check-ins)
-- Gentle visual cue after saving a check-in
-- Threads sorted by recent activity
+Phase 2 introduces the idea that Go Back supports two complementary modes:
+3. Daily return: remembering context and taking one small step now.
+4. Periodic reflection: reviewing multiple threads together to surface insight, tension and intention.
 
----
+This opens space for:
+* weekly reflection views,
+* grouping activity by time blocks instead of only by thread,
+* noticing imbalances across creative domains,
+* articulating insight, challenge and intention before acting.
 
-## Rhythm, Time & Mobile
+Strategy here is emergent, not planned in advance.
 
-**Goal:**  
-> “This works with my energy, not against it.”
+## Clarity, Framing & Self-Guidance
+Goal: “I understand what kind of thinking this app supports.”
 
-Possible directions:
-- User-defined return cadence (weekly / monthly)
-- Simple calendar export (ICS)
-- Mobile-friendly, responsive UI
+As Go Back evolves, Phase 2 focuses on:
+* clearer framing of the app’s purpose,
+* gentle explanation of concepts like Threads and Go Back,
+* language that supports reflection.
 
----
+The app increasingly acts as a self-guiding container: a place to think, decide and return privately.
 
-## Meaning, Identity & Sustainability
+## Ownership Without Management
 
-**Goal:**  
-> “This supports who I’m becoming.”
+Goal: “This is my strategy space.”
 
-Possible directions:
-- Vision or meaning sidebar
-- Personalisation (colours, backgrounds, aesthetic modes)
-- Support for neurodivergent users
-- Payments (Stripe)
-- Multiple projects per user
-- Multilingual UI (optional, possibly never)
+Phase 2 prioritises:
+* personal ownership of Threads and history,
+* cross-device access and persistence to protect continuity.
 
----
+## Phase 2 positions Go Back as a Solo Strategy Tool:
 
-These ideas are intentionally parked here to preserve learning  
-without creating pressure or expectation.
+A quiet space where a solo creator:
+1. remembers where they’ve been,
+2. reflects on what matters now,
+3. and chooses one small step to move forward.
+
