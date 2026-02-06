@@ -1,59 +1,46 @@
-# Phase 2 — From Continuity to Solo Strategy
+# Phase 2 — Clarifying Continuity
 This page describes the next evolution of Go Back after Phase 1.
 
-* Phase 1 validated a simple but powerful loop: return → remember → take one small step.
-* Phase 2 explores how that loop can grow into a personal strategy practice for solo creators (without becoming a productivity system, or goal manager).
+Phase 1 validated a simple but powerful loop: return → remember → take one small step
+
+Phase 2 focuses on strengthening and clarifying this loop before expanding it further. The emphasis is on:
+- removing confusion,
+- deepening ownership,
+- and protecting continuity over time.
 
 These directions are informed by:
-* early user feedback,
-* long-term personal use,
-* and observing how solo creators reflect, decide and act in conditions of **uncertainty**.
+- early user feedback,
+- long-term personal use,
+- and observing how solo creators think and act in conditions of uncertainty.
 
 ## Continuity as Strategic Memory
-Goal: “When I return, I remember not just what I did, but where my work is heading.”
+Goal: “When I return, I remember where I left off, even after time away.”
 
-Phase 2 deepens continuity from simple recall --> strategic memory:
-1. Threads become long-lived containers for evolving ideas via activity logs.
-2. Past actions provide context for present decisions.
-3. Return feels natural even after long gaps.
-
-## Reflection as a Solo Strategy Practice
-Goal: “I can step back, reflect across threads and decide what deserves my energy next.”
-
-Phase 2 introduces the idea that Go Back supports two complementary modes:
-3. Daily return: remembering context and taking one small step now.
-4. Periodic reflection: reviewing multiple threads together to surface insight, tension and intention.
-
-This opens space for:
-* weekly reflection views,
-* grouping activity by time blocks instead of only by thread,
-* noticing imbalances across creative domains,
-* articulating insight, challenge and intention before acting.
-
-Strategy here is emergent, not planned in advance.
+This includes:
+- Threads as long-lived containers for evolving work
+- Checkins as lightweight memory
+- Context preserved across sessions and devices
+- Return feeling natural after days, weeks, or months away
 
 ## Clarity, Framing & Self-Guidance
-Goal: “I understand what kind of thinking this app supports.”
-
-As Go Back evolves, Phase 2 focuses on:
-* clearer framing of the app’s purpose,
-* gentle explanation of concepts like Threads and Go Back,
-* language that supports reflection.
-
-The app increasingly acts as a self-guiding container: a place to think, decide and return privately.
-
-## Ownership Without Management
-
-Goal: “This is my strategy space.”
+Goal: “I understand what this app is for and what kind of thinking it supports.”
 
 Phase 2 prioritises:
-* personal ownership of Threads and history,
-* cross-device access and persistence to protect continuity.
+- clear framing of what Go Back is (and is not),
+- simple explanations of concepts like Threads and Checkins,
+- language that emphasises process over performance.
 
-## Phase 2 positions Go Back as a Solo Strategy Tool:
+## Ownership Without Management
+Goal: “This is my space. My work survives here.”
 
-A quiet space where a solo creator:
-1. remembers where they’ve been,
-2. reflects on what matters now,
-3. and chooses one small step to move forward.
+Phase 2 strengthens personal ownership through:
+- user-defined Threads (create, rename, archive),
+- preserved checkin history (nothing feels disposable),
+- persistence and cross-device access.
 
+## Phase 2 in One Sentence
+
+Phase 2 makes Go Back a calm, personal space where a solo creator can:
+1. remember where they’ve been,
+2. regain context without pressure,
+3. and choose one small step to move forward.
