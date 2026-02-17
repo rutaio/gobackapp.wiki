@@ -2,9 +2,13 @@
 
 Welcome to the Go Back App documentation.
 
-Go Back App is an early-stage SaaS MVP built to explore how people who work alone can maintain **continuity** across long-term work threads.
+## App Purpose:
 
-This Wiki documents:
+* Go Back App is an early-stage SaaS MVP built to explore how people who work alone can maintain **continuity** across long-term work threads.
+* It is: A retrospective log of small completed steps that creates context for the next decision.
+* Core loop: Past steps → create memory → reduce cognitive load → decide next step → log it.
+
+### This Wiki documents:
 - the problem the app explores
 - the core concepts behind it
 - the intentionally small scope of Phase 1
